@@ -8,27 +8,27 @@ body:
   hash: sha256:a894e249367a08edaad2f5f8fc54c3369d5b92659f85421d98a6f502714fca59
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 禪門諸祖師偈頌上之下, id: KR6q0247_X_1b-juan-start, juan_n: 1b, jhead: 禪門諸祖師偈頌上之下}
-  - {type: 其他, offset: 7, content: 通明因緣四則, id: KR6q0247_X_1b-mulu-1, level: '1'}
-  - {type: 其他, offset: 1014, content: 高城和尚歌, id: KR6q0247_X_1b-mulu-2, level: '1'}
-  - {type: 其他, offset: 1508, content: 趙州和尚十二時歌, id: KR6q0247_X_1b-mulu-3, level: '1'}
-  - {type: 其他, offset: 2127, content: 永嘉真覺大師證道歌, id: KR6q0247_X_1b-mulu-4, level: '1'}
-  - {type: 其他, offset: 3947, content: 杯度禪師一鉢歌, id: KR6q0247_X_1b-mulu-5, level: '1'}
-  - {type: 其他, offset: 4945, content: 佛眼三自省, id: KR6q0247_X_1b-mulu-6, level: '1'}
-  - {type: 其他, offset: 5046, content: 溈山大圓禪師警䇿, id: KR6q0247_X_1b-mulu-7, level: '1'}
-  - {type: 其他, offset: 6705, content: 釋迦如來成道記, id: KR6q0247_X_1b-mulu-8, level: '1'}
-  - {type: 其他, offset: 8748, content: 永安僧堂記, id: KR6q0247_X_1b-mulu-9, level: '1'}
-  - {type: 其他, offset: 9487, content: 臨濟正宗記, id: KR6q0247_X_1b-mulu-10, level: '1'}
-  - {type: 其他, offset: 10517, content: 圜悟禪師送大慧住庵, id: KR6q0247_X_1b-mulu-11, level: '1'}
-  - {type: 其他, offset: 11068, content: 志公藥方, id: KR6q0247_X_1b-mulu-12, level: '1'}
-  - {type: 其他, offset: 11307, content: 國師對御, id: KR6q0247_X_1b-mulu-13, level: '1'}
-  - {type: 其他, offset: 11436, content: 天台大靜禪師坐禪銘, id: KR6q0247_X_1b-mulu-14, level: '1'}
-  - {type: 其他, offset: 11571, content: 坐禪除睡呪, id: KR6q0247_X_1b-mulu-15, level: '1'}
-  - {type: 其他, offset: 11593, content: 唐禪月大師大隱四字龜鑑, id: KR6q0247_X_1b-mulu-16, level: '1'}
-  - {type: 其他, offset: 11716, content: 佛印禪師降魔表, id: KR6q0247_X_1b-mulu-17, level: '1'}
-  - {type: 其他, offset: 12208, content: 慈受禪師小參警眾, id: KR6q0247_X_1b-mulu-18, level: '1'}
-  - {type: 其他, offset: 12674, content: 古德垂訓, id: KR6q0247_X_1b-mulu-19, level: '1'}
-  - {type: 其他, offset: 12796, content: 仰山飯, id: KR6q0247_X_1b-mulu-20, level: '1'}
-  - {type: 其他, offset: 13166, content: 保寧勇師示看經, id: KR6q0247_X_1b-mulu-21, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 通明因緣四則, id: KR6q0247_X_1b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1014, content: 高城和尚歌, id: KR6q0247_X_1b-mulu-2, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1508, content: 趙州和尚十二時歌, id: KR6q0247_X_1b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2127, content: 永嘉真覺大師證道歌, id: KR6q0247_X_1b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3947, content: 杯度禪師一鉢歌, id: KR6q0247_X_1b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4945, content: 佛眼三自省, id: KR6q0247_X_1b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5046, content: 溈山大圓禪師警䇿, id: KR6q0247_X_1b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6705, content: 釋迦如來成道記, id: KR6q0247_X_1b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8748, content: 永安僧堂記, id: KR6q0247_X_1b-mulu-9, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9487, content: 臨濟正宗記, id: KR6q0247_X_1b-mulu-10, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10517, content: 圜悟禪師送大慧住庵, id: KR6q0247_X_1b-mulu-11, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11068, content: 志公藥方, id: KR6q0247_X_1b-mulu-12, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11307, content: 國師對御, id: KR6q0247_X_1b-mulu-13, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11436, content: 天台大靜禪師坐禪銘, id: KR6q0247_X_1b-mulu-14, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11571, content: 坐禪除睡呪, id: KR6q0247_X_1b-mulu-15, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11593, content: 唐禪月大師大隱四字龜鑑, id: KR6q0247_X_1b-mulu-16, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11716, content: 佛印禪師降魔表, id: KR6q0247_X_1b-mulu-17, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12208, content: 慈受禪師小參警眾, id: KR6q0247_X_1b-mulu-18, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12674, content: 古德垂訓, id: KR6q0247_X_1b-mulu-19, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 12796, content: 仰山飯, id: KR6q0247_X_1b-mulu-20, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 13166, content: 保寧勇師示看經, id: KR6q0247_X_1b-mulu-21, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 13375, content: 禪門諸祖師偈頌上之下, id: KR6q0247_X_1b-juan-end, juan_n: 1b, jhead: 禪門諸祖師偈頌上之下}
 metadata:
   title: 禪門諸祖師偈頌
@@ -38,4 +38,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X66/X66n1298.xml
     old_id: X66n1298
-hash: sha256:b74c415cf12a68e6853a22f52e48a1e2743f639f8b46892c9c431fb381b30299
+hash: sha256:f68e6085ff657314c43683bec1ef6db325b6631e628681c0f98168842ac82ce2

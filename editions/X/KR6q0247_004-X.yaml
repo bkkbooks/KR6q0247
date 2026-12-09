@@ -8,131 +8,131 @@ body:
   hash: sha256:a298d326c45e3d03e07b81a1b0e59cd3d9110089063be9b4021bccaeaf0fcd0d
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 禪門諸祖師偈頌下之上, id: KR6q0247_X_2a-juan-start, juan_n: 2a, jhead: 禪門諸祖師偈頌下之上}
-  - {type: 其他, offset: 6, content: 禪月大師山居詩, id: KR6q0247_X_2a-mulu-1, level: '1'}
-  - {type: 序, offset: 6, content: 禪月大師山居詩序, id: KR6q0247_X_2a-mulu-2, level: '2'}
-  - {type: 其他, offset: 75, content: 第一, id: KR6q0247_X_2a-mulu-3, level: '2'}
-  - {type: 其他, offset: 136, content: 第二, id: KR6q0247_X_2a-mulu-4, level: '2'}
-  - {type: 其他, offset: 194, content: 第三, id: KR6q0247_X_2a-mulu-5, level: '2'}
-  - {type: 其他, offset: 252, content: 第四, id: KR6q0247_X_2a-mulu-6, level: '2'}
-  - {type: 其他, offset: 310, content: 第五, id: KR6q0247_X_2a-mulu-7, level: '2'}
-  - {type: 其他, offset: 368, content: 第六, id: KR6q0247_X_2a-mulu-8, level: '2'}
-  - {type: 其他, offset: 426, content: 第七, id: KR6q0247_X_2a-mulu-9, level: '2'}
-  - {type: 其他, offset: 483, content: 第八, id: KR6q0247_X_2a-mulu-10, level: '2'}
-  - {type: 其他, offset: 541, content: 第九, id: KR6q0247_X_2a-mulu-11, level: '2'}
-  - {type: 其他, offset: 599, content: 第十, id: KR6q0247_X_2a-mulu-12, level: '2'}
-  - {type: 其他, offset: 657, content: 第十一, id: KR6q0247_X_2a-mulu-13, level: '2'}
-  - {type: 其他, offset: 715, content: 第十二, id: KR6q0247_X_2a-mulu-14, level: '2'}
-  - {type: 其他, offset: 774, content: 第十三, id: KR6q0247_X_2a-mulu-15, level: '2'}
-  - {type: 其他, offset: 833, content: 第十四, id: KR6q0247_X_2a-mulu-16, level: '2'}
-  - {type: 其他, offset: 892, content: 第十五, id: KR6q0247_X_2a-mulu-17, level: '2'}
-  - {type: 其他, offset: 964, content: 第十六, id: KR6q0247_X_2a-mulu-18, level: '2'}
-  - {type: 其他, offset: 1023, content: 第十七, id: KR6q0247_X_2a-mulu-19, level: '2'}
-  - {type: 其他, offset: 1082, content: 第十八, id: KR6q0247_X_2a-mulu-20, level: '2'}
-  - {type: 其他, offset: 1141, content: 第十九, id: KR6q0247_X_2a-mulu-21, level: '2'}
-  - {type: 其他, offset: 1200, content: 第二十, id: KR6q0247_X_2a-mulu-22, level: '2'}
-  - {type: 其他, offset: 1273, content: 第二十一, id: KR6q0247_X_2a-mulu-23, level: '2'}
-  - {type: 其他, offset: 1333, content: 第二十二, id: KR6q0247_X_2a-mulu-24, level: '2'}
-  - {type: 其他, offset: 1393, content: 第二十三, id: KR6q0247_X_2a-mulu-25, level: '2'}
-  - {type: 其他, offset: 1453, content: 第二十四, id: KR6q0247_X_2a-mulu-26, level: '2'}
-  - {type: 其他, offset: 1513, content: 誌公和尚十四科頌, id: KR6q0247_X_2a-mulu-27, level: '1'}
-  - {type: 其他, offset: 1521, content: 菩提煩惱不二, id: KR6q0247_X_2a-mulu-28, level: '2'}
-  - {type: 其他, offset: 1611, content: 持犯不二, id: KR6q0247_X_2a-mulu-29, level: '2'}
-  - {type: 其他, offset: 1723, content: 佛與眾在不二, id: KR6q0247_X_2a-mulu-30, level: '2'}
-  - {type: 其他, offset: 1801, content: 事理不二, id: KR6q0247_X_2a-mulu-31, level: '2'}
-  - {type: 其他, offset: 1901, content: 靜亂不二, id: KR6q0247_X_2a-mulu-32, level: '2'}
-  - {type: 其他, offset: 1989, content: 善惡不二, id: KR6q0247_X_2a-mulu-33, level: '2'}
-  - {type: 其他, offset: 2101, content: 色空不二, id: KR6q0247_X_2a-mulu-34, level: '2'}
-  - {type: 其他, offset: 2225, content: 生死不二, id: KR6q0247_X_2a-mulu-35, level: '2'}
-  - {type: 其他, offset: 2361, content: 斷除不二, id: KR6q0247_X_2a-mulu-36, level: '2'}
-  - {type: 其他, offset: 2545, content: 真俗不二, id: KR6q0247_X_2a-mulu-37, level: '2'}
-  - {type: 其他, offset: 2657, content: 解縛不二, id: KR6q0247_X_2a-mulu-38, level: '2'}
-  - {type: 其他, offset: 2781, content: 境照不二, id: KR6q0247_X_2a-mulu-39, level: '2'}
-  - {type: 其他, offset: 2881, content: 運用無礙, id: KR6q0247_X_2a-mulu-40, level: '2'}
-  - {type: 其他, offset: 2957, content: 迷悟不二, id: KR6q0247_X_2a-mulu-41, level: '2'}
-  - {type: 其他, offset: 3045, content: 騰騰和尚了元歌, id: KR6q0247_X_2a-mulu-42, level: '1'}
-  - {type: 其他, offset: 3184, content: 石頭和尚艸庵歌, id: KR6q0247_X_2a-mulu-43, level: '1'}
-  - {type: 其他, offset: 3408, content: 石頭和尚參同契, id: KR6q0247_X_2a-mulu-44, level: '1'}
-  - {type: 其他, offset: 3432, content: 第一標題述序以示端由, id: KR6q0247_X_2a-mulu-45, level: '2'}
-  - {type: 其他, offset: 3462, content: 第二方便建立不離真源, id: KR6q0247_X_2a-mulu-46, level: '2'}
-  - {type: 其他, offset: 3476, content: 第一明真源本覺不迷理, id: KR6q0247_X_2a-mulu-47, level: '3'}
-  - {type: 其他, offset: 3517, content: 第二根境無住, id: KR6q0247_X_2a-mulu-48, level: '3'}
-  - {type: 其他, offset: 3555, content: 第三色聲無礙, id: KR6q0247_X_2a-mulu-49, level: '3'}
-  - {type: 其他, offset: 3591, content: 第四四大無塵, id: KR6q0247_X_2a-mulu-50, level: '3'}
-  - {type: 其他, offset: 3627, content: 第五十二處依真建立, id: KR6q0247_X_2a-mulu-51, level: '3'}
-  - {type: 其他, offset: 3675, content: 第六不滯有無, id: KR6q0247_X_2a-mulu-52, level: '3'}
-  - {type: 其他, offset: 3721, content: 第七萬法無差真心獨露, id: KR6q0247_X_2a-mulu-53, level: '3'}
-  - {type: 其他, offset: 3761, content: 第三明因會果方顯極談, id: KR6q0247_X_2a-mulu-54, level: '2'}
-  - {type: 其他, offset: 3785, content: 第四勸進初學意在流通, id: KR6q0247_X_2a-mulu-55, level: '2'}
-  - {type: 其他, offset: 3829, content: 蘇溪和尚牧護歌, id: KR6q0247_X_2a-mulu-56, level: '1'}
-  - {type: 其他, offset: 4046, content: 樂普和尚浮漚歌, id: KR6q0247_X_2a-mulu-57, level: '1'}
-  - {type: 其他, offset: 4192, content: 丹霞和尚翫珠吟二首, id: KR6q0247_X_2a-mulu-58, level: '1'}
-  - {type: 其他, offset: 4395, content: 其二, id: KR6q0247_X_2a-mulu-59, level: '2'}
-  - {type: 其他, offset: 4586, content: 道吾和尚樂道歌, id: KR6q0247_X_2a-mulu-60, level: '1'}
-  - {type: 其他, offset: 4825, content: 傅大士心王銘, id: KR6q0247_X_2a-mulu-61, level: '1'}
-  - {type: 其他, offset: 5175, content: 南嶽懶瓚和尚歌, id: KR6q0247_X_2a-mulu-62, level: '1'}
-  - {type: 其他, offset: 5543, content: 香嚴襲燈大師智閑頌, id: KR6q0247_X_2a-mulu-63, level: '1'}
-  - {type: 其他, offset: 5556, content: 授指, id: KR6q0247_X_2a-mulu-64, level: '2'}
-  - {type: 其他, offset: 5702, content: 最後語, id: KR6q0247_X_2a-mulu-65, level: '2'}
-  - {type: 其他, offset: 5753, content: 暢玄與崔大夫, id: KR6q0247_X_2a-mulu-66, level: '2'}
-  - {type: 其他, offset: 5799, content: 達道場與城陰行者, id: KR6q0247_X_2a-mulu-67, level: '2'}
-  - {type: 其他, offset: 5847, content: 與薛判官, id: KR6q0247_X_2a-mulu-68, level: '2'}
-  - {type: 其他, offset: 5902, content: 與臨濡縣行者, id: KR6q0247_X_2a-mulu-69, level: '2'}
-  - {type: 其他, offset: 5948, content: 顯旨, id: KR6q0247_X_2a-mulu-70, level: '2'}
-  - {type: 其他, offset: 5990, content: 三句後意, id: KR6q0247_X_2a-mulu-71, level: '2'}
-  - {type: 其他, offset: 6014, content: 答鄭郎中問, id: KR6q0247_X_2a-mulu-72, level: '2'}
-  - {type: 其他, offset: 6073, content: 譚道, id: KR6q0247_X_2a-mulu-73, level: '2'}
-  - {type: 其他, offset: 6095, content: 與學人玄機, id: KR6q0247_X_2a-mulu-74, level: '2'}
-  - {type: 其他, offset: 6132, content: 明道, id: KR6q0247_X_2a-mulu-75, level: '2'}
-  - {type: 其他, offset: 6154, content: 玄旨, id: KR6q0247_X_2a-mulu-76, level: '2'}
-  - {type: 其他, offset: 6176, content: 與鄧州行者, id: KR6q0247_X_2a-mulu-77, level: '2'}
-  - {type: 其他, offset: 6211, content: 三跳後, id: KR6q0247_X_2a-mulu-78, level: '2'}
-  - {type: 其他, offset: 6234, content: 上根, id: KR6q0247_X_2a-mulu-79, level: '2'}
-  - {type: 其他, offset: 6268, content: 破法身見, id: KR6q0247_X_2a-mulu-80, level: '2'}
-  - {type: 其他, offset: 6312, content: 獨脚, id: KR6q0247_X_2a-mulu-81, level: '2'}
-  - {type: 其他, offset: 6337, content: 南嶽惟勁禪師覺地頌一首, id: KR6q0247_X_2a-mulu-82, level: '1'}
-  - {type: 其他, offset: 6896, content: 僧亡名息心銘, id: KR6q0247_X_2a-mulu-83, level: '1'}
-  - {type: 其他, offset: 7240, content: 雲頂山德敷禪師詩, id: KR6q0247_X_2a-mulu-84, level: '1'}
-  - {type: 其他, offset: 7251, content: 語默難測, id: KR6q0247_X_2a-mulu-85, level: '2'}
-  - {type: 其他, offset: 7311, content: 祖教逈異, id: KR6q0247_X_2a-mulu-86, level: '2'}
-  - {type: 其他, offset: 7370, content: 學難得妙, id: KR6q0247_X_2a-mulu-87, level: '2'}
-  - {type: 其他, offset: 7430, content: 祇對不得, id: KR6q0247_X_2a-mulu-88, level: '2'}
-  - {type: 其他, offset: 7490, content: 事無指的, id: KR6q0247_X_2a-mulu-89, level: '2'}
-  - {type: 其他, offset: 7550, content: 自樂僻執, id: KR6q0247_X_2a-mulu-90, level: '2'}
-  - {type: 其他, offset: 7610, content: 須知起倒, id: KR6q0247_X_2a-mulu-91, level: '2'}
-  - {type: 其他, offset: 7670, content: 言行相扶, id: KR6q0247_X_2a-mulu-92, level: '2'}
-  - {type: 其他, offset: 7730, content: 一句子玄, id: KR6q0247_X_2a-mulu-93, level: '2'}
-  - {type: 其他, offset: 7790, content: 古今大意, id: KR6q0247_X_2a-mulu-94, level: '2'}
-  - {type: 其他, offset: 7850, content: 歸宗至真禪師智常頌一首, id: KR6q0247_X_2a-mulu-95, level: '1'}
-  - {type: 其他, offset: 7971, content: 筠州九峯詮和尚山居詩, id: KR6q0247_X_2a-mulu-96, level: '1'}
-  - {type: 其他, offset: 7989, content: 第一, id: KR6q0247_X_2a-mulu-97, level: '2'}
-  - {type: 其他, offset: 8031, content: 第二, id: KR6q0247_X_2a-mulu-98, level: '2'}
-  - {type: 其他, offset: 8073, content: 第三, id: KR6q0247_X_2a-mulu-99, level: '2'}
-  - {type: 其他, offset: 8115, content: 第四, id: KR6q0247_X_2a-mulu-100, level: '2'}
-  - {type: 其他, offset: 8157, content: 第五, id: KR6q0247_X_2a-mulu-101, level: '2'}
-  - {type: 其他, offset: 8199, content: 第六, id: KR6q0247_X_2a-mulu-102, level: '2'}
-  - {type: 其他, offset: 8241, content: 第七, id: KR6q0247_X_2a-mulu-103, level: '2'}
-  - {type: 其他, offset: 8283, content: 第八, id: KR6q0247_X_2a-mulu-104, level: '2'}
-  - {type: 其他, offset: 8325, content: 第九, id: KR6q0247_X_2a-mulu-105, level: '2'}
-  - {type: 其他, offset: 8367, content: 第十, id: KR6q0247_X_2a-mulu-106, level: '2'}
-  - {type: 其他, offset: 8409, content: 第十一, id: KR6q0247_X_2a-mulu-107, level: '2'}
-  - {type: 其他, offset: 8452, content: 第十二, id: KR6q0247_X_2a-mulu-108, level: '2'}
-  - {type: 其他, offset: 8495, content: 第十三, id: KR6q0247_X_2a-mulu-109, level: '2'}
-  - {type: 其他, offset: 8538, content: 第十四, id: KR6q0247_X_2a-mulu-110, level: '2'}
-  - {type: 其他, offset: 8581, content: 第十五, id: KR6q0247_X_2a-mulu-111, level: '2'}
-  - {type: 其他, offset: 8624, content: 第十六, id: KR6q0247_X_2a-mulu-112, level: '2'}
-  - {type: 其他, offset: 8667, content: 第十七, id: KR6q0247_X_2a-mulu-113, level: '2'}
-  - {type: 其他, offset: 8726, content: 第十八, id: KR6q0247_X_2a-mulu-114, level: '2'}
-  - {type: 其他, offset: 8785, content: 第十九, id: KR6q0247_X_2a-mulu-115, level: '2'}
-  - {type: 其他, offset: 8844, content: 第二十, id: KR6q0247_X_2a-mulu-116, level: '2'}
-  - {type: 其他, offset: 8903, content: 第二十一, id: KR6q0247_X_2a-mulu-117, level: '2'}
-  - {type: 其他, offset: 8963, content: 第二十二, id: KR6q0247_X_2a-mulu-118, level: '2'}
-  - {type: 其他, offset: 9023, content: 傅大士四相頌, id: KR6q0247_X_2a-mulu-119, level: '1'}
-  - {type: 其他, offset: 9029, content: 生, id: KR6q0247_X_2a-mulu-120, level: '2'}
-  - {type: 其他, offset: 9070, content: 老, id: KR6q0247_X_2a-mulu-121, level: '2'}
-  - {type: 其他, offset: 9111, content: 病, id: KR6q0247_X_2a-mulu-122, level: '2'}
-  - {type: 其他, offset: 9152, content: 死, id: KR6q0247_X_2a-mulu-123, level: '2'}
-  - {type: 其他, offset: 9193, content: 撫州永安法堂記, id: KR6q0247_X_2a-mulu-124, level: '1'}
-  - {type: 其他, offset: 9999, content: 華藏無盡燈記, id: KR6q0247_X_2a-mulu-125, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6, content: 禪月大師山居詩, id: KR6q0247_X_2a-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6, content: 禪月大師山居詩序, id: KR6q0247_X_2a-mulu-2, level: '2', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 75, content: 第一, id: KR6q0247_X_2a-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 136, content: 第二, id: KR6q0247_X_2a-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 194, content: 第三, id: KR6q0247_X_2a-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 252, content: 第四, id: KR6q0247_X_2a-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 310, content: 第五, id: KR6q0247_X_2a-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 368, content: 第六, id: KR6q0247_X_2a-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 426, content: 第七, id: KR6q0247_X_2a-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 483, content: 第八, id: KR6q0247_X_2a-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 541, content: 第九, id: KR6q0247_X_2a-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 599, content: 第十, id: KR6q0247_X_2a-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 657, content: 第十一, id: KR6q0247_X_2a-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 715, content: 第十二, id: KR6q0247_X_2a-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 774, content: 第十三, id: KR6q0247_X_2a-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 833, content: 第十四, id: KR6q0247_X_2a-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 892, content: 第十五, id: KR6q0247_X_2a-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 964, content: 第十六, id: KR6q0247_X_2a-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1023, content: 第十七, id: KR6q0247_X_2a-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1082, content: 第十八, id: KR6q0247_X_2a-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1141, content: 第十九, id: KR6q0247_X_2a-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1200, content: 第二十, id: KR6q0247_X_2a-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1273, content: 第二十一, id: KR6q0247_X_2a-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1333, content: 第二十二, id: KR6q0247_X_2a-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1393, content: 第二十三, id: KR6q0247_X_2a-mulu-25, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1453, content: 第二十四, id: KR6q0247_X_2a-mulu-26, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1513, content: 誌公和尚十四科頌, id: KR6q0247_X_2a-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1521, content: 菩提煩惱不二, id: KR6q0247_X_2a-mulu-28, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1611, content: 持犯不二, id: KR6q0247_X_2a-mulu-29, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1723, content: 佛與眾在不二, id: KR6q0247_X_2a-mulu-30, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1801, content: 事理不二, id: KR6q0247_X_2a-mulu-31, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1901, content: 靜亂不二, id: KR6q0247_X_2a-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1989, content: 善惡不二, id: KR6q0247_X_2a-mulu-33, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2101, content: 色空不二, id: KR6q0247_X_2a-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2225, content: 生死不二, id: KR6q0247_X_2a-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2361, content: 斷除不二, id: KR6q0247_X_2a-mulu-36, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2545, content: 真俗不二, id: KR6q0247_X_2a-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2657, content: 解縛不二, id: KR6q0247_X_2a-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2781, content: 境照不二, id: KR6q0247_X_2a-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2881, content: 運用無礙, id: KR6q0247_X_2a-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2957, content: 迷悟不二, id: KR6q0247_X_2a-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3045, content: 騰騰和尚了元歌, id: KR6q0247_X_2a-mulu-42, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3184, content: 石頭和尚艸庵歌, id: KR6q0247_X_2a-mulu-43, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3408, content: 石頭和尚參同契, id: KR6q0247_X_2a-mulu-44, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3432, content: 第一標題述序以示端由, id: KR6q0247_X_2a-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3462, content: 第二方便建立不離真源, id: KR6q0247_X_2a-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3476, content: 第一明真源本覺不迷理, id: KR6q0247_X_2a-mulu-47, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3517, content: 第二根境無住, id: KR6q0247_X_2a-mulu-48, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3555, content: 第三色聲無礙, id: KR6q0247_X_2a-mulu-49, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3591, content: 第四四大無塵, id: KR6q0247_X_2a-mulu-50, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3627, content: 第五十二處依真建立, id: KR6q0247_X_2a-mulu-51, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3675, content: 第六不滯有無, id: KR6q0247_X_2a-mulu-52, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3721, content: 第七萬法無差真心獨露, id: KR6q0247_X_2a-mulu-53, level: '3', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3761, content: 第三明因會果方顯極談, id: KR6q0247_X_2a-mulu-54, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3785, content: 第四勸進初學意在流通, id: KR6q0247_X_2a-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3829, content: 蘇溪和尚牧護歌, id: KR6q0247_X_2a-mulu-56, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4046, content: 樂普和尚浮漚歌, id: KR6q0247_X_2a-mulu-57, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4192, content: 丹霞和尚翫珠吟二首, id: KR6q0247_X_2a-mulu-58, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4395, content: 其二, id: KR6q0247_X_2a-mulu-59, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4586, content: 道吾和尚樂道歌, id: KR6q0247_X_2a-mulu-60, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4825, content: 傅大士心王銘, id: KR6q0247_X_2a-mulu-61, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5175, content: 南嶽懶瓚和尚歌, id: KR6q0247_X_2a-mulu-62, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5543, content: 香嚴襲燈大師智閑頌, id: KR6q0247_X_2a-mulu-63, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5556, content: 授指, id: KR6q0247_X_2a-mulu-64, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5702, content: 最後語, id: KR6q0247_X_2a-mulu-65, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5753, content: 暢玄與崔大夫, id: KR6q0247_X_2a-mulu-66, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5799, content: 達道場與城陰行者, id: KR6q0247_X_2a-mulu-67, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5847, content: 與薛判官, id: KR6q0247_X_2a-mulu-68, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5902, content: 與臨濡縣行者, id: KR6q0247_X_2a-mulu-69, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5948, content: 顯旨, id: KR6q0247_X_2a-mulu-70, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5990, content: 三句後意, id: KR6q0247_X_2a-mulu-71, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6014, content: 答鄭郎中問, id: KR6q0247_X_2a-mulu-72, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6073, content: 譚道, id: KR6q0247_X_2a-mulu-73, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6095, content: 與學人玄機, id: KR6q0247_X_2a-mulu-74, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6132, content: 明道, id: KR6q0247_X_2a-mulu-75, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6154, content: 玄旨, id: KR6q0247_X_2a-mulu-76, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6176, content: 與鄧州行者, id: KR6q0247_X_2a-mulu-77, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6211, content: 三跳後, id: KR6q0247_X_2a-mulu-78, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6234, content: 上根, id: KR6q0247_X_2a-mulu-79, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6268, content: 破法身見, id: KR6q0247_X_2a-mulu-80, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6312, content: 獨脚, id: KR6q0247_X_2a-mulu-81, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6337, content: 南嶽惟勁禪師覺地頌一首, id: KR6q0247_X_2a-mulu-82, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6896, content: 僧亡名息心銘, id: KR6q0247_X_2a-mulu-83, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7240, content: 雲頂山德敷禪師詩, id: KR6q0247_X_2a-mulu-84, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7251, content: 語默難測, id: KR6q0247_X_2a-mulu-85, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7311, content: 祖教逈異, id: KR6q0247_X_2a-mulu-86, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7370, content: 學難得妙, id: KR6q0247_X_2a-mulu-87, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7430, content: 祇對不得, id: KR6q0247_X_2a-mulu-88, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7490, content: 事無指的, id: KR6q0247_X_2a-mulu-89, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7550, content: 自樂僻執, id: KR6q0247_X_2a-mulu-90, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7610, content: 須知起倒, id: KR6q0247_X_2a-mulu-91, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7670, content: 言行相扶, id: KR6q0247_X_2a-mulu-92, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7730, content: 一句子玄, id: KR6q0247_X_2a-mulu-93, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7790, content: 古今大意, id: KR6q0247_X_2a-mulu-94, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7850, content: 歸宗至真禪師智常頌一首, id: KR6q0247_X_2a-mulu-95, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7971, content: 筠州九峯詮和尚山居詩, id: KR6q0247_X_2a-mulu-96, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7989, content: 第一, id: KR6q0247_X_2a-mulu-97, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8031, content: 第二, id: KR6q0247_X_2a-mulu-98, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8073, content: 第三, id: KR6q0247_X_2a-mulu-99, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8115, content: 第四, id: KR6q0247_X_2a-mulu-100, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8157, content: 第五, id: KR6q0247_X_2a-mulu-101, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8199, content: 第六, id: KR6q0247_X_2a-mulu-102, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8241, content: 第七, id: KR6q0247_X_2a-mulu-103, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8283, content: 第八, id: KR6q0247_X_2a-mulu-104, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8325, content: 第九, id: KR6q0247_X_2a-mulu-105, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8367, content: 第十, id: KR6q0247_X_2a-mulu-106, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8409, content: 第十一, id: KR6q0247_X_2a-mulu-107, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8452, content: 第十二, id: KR6q0247_X_2a-mulu-108, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8495, content: 第十三, id: KR6q0247_X_2a-mulu-109, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8538, content: 第十四, id: KR6q0247_X_2a-mulu-110, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8581, content: 第十五, id: KR6q0247_X_2a-mulu-111, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8624, content: 第十六, id: KR6q0247_X_2a-mulu-112, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8667, content: 第十七, id: KR6q0247_X_2a-mulu-113, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8726, content: 第十八, id: KR6q0247_X_2a-mulu-114, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8785, content: 第十九, id: KR6q0247_X_2a-mulu-115, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8844, content: 第二十, id: KR6q0247_X_2a-mulu-116, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8903, content: 第二十一, id: KR6q0247_X_2a-mulu-117, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8963, content: 第二十二, id: KR6q0247_X_2a-mulu-118, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9023, content: 傅大士四相頌, id: KR6q0247_X_2a-mulu-119, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9029, content: 生, id: KR6q0247_X_2a-mulu-120, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9070, content: 老, id: KR6q0247_X_2a-mulu-121, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9111, content: 病, id: KR6q0247_X_2a-mulu-122, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9152, content: 死, id: KR6q0247_X_2a-mulu-123, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9193, content: 撫州永安法堂記, id: KR6q0247_X_2a-mulu-124, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9999, content: 華藏無盡燈記, id: KR6q0247_X_2a-mulu-125, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 10498, content: 禪門諸祖師偈頌下之上, id: KR6q0247_X_2a-juan-end, juan_n: 2a, jhead: 禪門諸祖師偈頌下之上}
 metadata:
   title: 禪門諸祖師偈頌
@@ -142,4 +142,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X66/X66n1298.xml
     old_id: X66n1298
-hash: sha256:0a3c0ef56d8bb2640e87fe459744721e3925db4355dcb96fd61f7316d0092efa
+hash: sha256:5d12ac332bb7da9bcb5d294482f4248535cbbef054a22afd59b6de53898e6bc1

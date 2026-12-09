@@ -8,72 +8,72 @@ body:
   hash: sha256:9a57dc795c7a517908b9cb528c23a3b75882da1a6a7aef409ba30252bff326e5
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 禪門諸祖師偈頌下之下, id: KR6q0247_X_2b-juan-start, juan_n: 2b, jhead: 禪門諸祖師偈頌下之下}
-  - {type: 其他, offset: 6, content: 佛燈明禪師燈記, id: KR6q0247_X_2b-mulu-1, level: '1'}
-  - {type: 序, offset: 336, content: 長明燈序, id: KR6q0247_X_2b-mulu-2, level: '1'}
-  - {type: 其他, offset: 838, content: 尊僧篇, id: KR6q0247_X_2b-mulu-3, level: '1'}
-  - {type: 其他, offset: 1422, content: 雲峯悅和尚小參, id: KR6q0247_X_2b-mulu-4, level: '1'}
-  - {type: 其他, offset: 1788, content: 南岳省行堂記, id: KR6q0247_X_2b-mulu-5, level: '1'}
-  - {type: 其他, offset: 2149, content: 怡山然禪師發願文, id: KR6q0247_X_2b-mulu-6, level: '1'}
-  - {type: 其他, offset: 2644, content: 月林觀和尚體道銘, id: KR6q0247_X_2b-mulu-7, level: '1'}
-  - {type: 其他, offset: 2872, content: 白楊順和尚垂誡, id: KR6q0247_X_2b-mulu-8, level: '1'}
-  - {type: 其他, offset: 2961, content: 早辰下床念偈呪, id: KR6q0247_X_2b-mulu-9, level: '2'}
-  - {type: 其他, offset: 3003, content: 洗手面呪, id: KR6q0247_X_2b-mulu-10, level: '2'}
-  - {type: 其他, offset: 3014, content: 披袈裟念偈呪, id: KR6q0247_X_2b-mulu-11, level: '2'}
-  - {type: 其他, offset: 3046, content: 入堂偈, id: KR6q0247_X_2b-mulu-12, level: '2'}
-  - {type: 其他, offset: 3069, content: 登床偈, id: KR6q0247_X_2b-mulu-13, level: '2'}
-  - {type: 其他, offset: 3108, content: 下鉢偈, id: KR6q0247_X_2b-mulu-14, level: '2'}
-  - {type: 其他, offset: 3127, content: 聞鎚偈, id: KR6q0247_X_2b-mulu-15, level: '2'}
-  - {type: 其他, offset: 3150, content: 展鉢偈, id: KR6q0247_X_2b-mulu-16, level: '2'}
-  - {type: 其他, offset: 3180, content: 施食偈, id: KR6q0247_X_2b-mulu-17, level: '2'}
-  - {type: 其他, offset: 3213, content: 折水偈, id: KR6q0247_X_2b-mulu-18, level: '2'}
-  - {type: 其他, offset: 3271, content: 入浴淨身呪, id: KR6q0247_X_2b-mulu-19, level: '2'}
-  - {type: 其他, offset: 3284, content: 去穢呪, id: KR6q0247_X_2b-mulu-20, level: '2'}
-  - {type: 其他, offset: 3296, content: 登淨呪, id: KR6q0247_X_2b-mulu-21, level: '2'}
-  - {type: 其他, offset: 3306, content: 洗淨偈, id: KR6q0247_X_2b-mulu-22, level: '2'}
-  - {type: 其他, offset: 3317, content: 聞鍾聲偈, id: KR6q0247_X_2b-mulu-23, level: '2'}
-  - {type: 其他, offset: 3352, content: 一切處一切時常發願云, id: KR6q0247_X_2b-mulu-24, level: '2'}
-  - {type: 其他, offset: 3390, content: 慈受禪師示眾箴規, id: KR6q0247_X_2b-mulu-25, level: '1'}
-  - {type: 其他, offset: 4527, content: 佛心和尚坐禪銘, id: KR6q0247_X_2b-mulu-26, level: '1'}
-  - {type: 其他, offset: 4857, content: 慈恩大師出家葴, id: KR6q0247_X_2b-mulu-27, level: '1'}
-  - {type: 其他, offset: 5189, content: 禪月大師戒童行, id: KR6q0247_X_2b-mulu-28, level: '1'}
-  - {type: 其他, offset: 5499, content: 仁宗皇帝讚僧, id: KR6q0247_X_2b-mulu-29, level: '1'}
-  - {type: 其他, offset: 5561, content: 永明壽禪師垂誡, id: KR6q0247_X_2b-mulu-30, level: '1'}
-  - {type: 其他, offset: 6071, content: 枯禪辭住鼓山, id: KR6q0247_X_2b-mulu-31, level: '1'}
-  - {type: 其他, offset: 6136, content: 胡尚書和再請, id: KR6q0247_X_2b-mulu-32, level: '2'}
-  - {type: 其他, offset: 6199, content: 洞山辭親書, id: KR6q0247_X_2b-mulu-33, level: '1'}
-  - {type: 其他, offset: 6599, content: 後書, id: KR6q0247_X_2b-mulu-34, level: '2'}
-  - {type: 其他, offset: 6790, content: 娘回書, id: KR6q0247_X_2b-mulu-35, level: '2'}
-  - {type: 其他, offset: 6969, content: 梁山廓庵則和尚十牛頌, id: KR6q0247_X_2b-mulu-36, level: '1'}
-  - {type: 其他, offset: 6979, content: 尋牛, id: KR6q0247_X_2b-mulu-37, level: '2'}
-  - {type: 其他, offset: 7045, content: 見迹, id: KR6q0247_X_2b-mulu-38, level: '2'}
-  - {type: 其他, offset: 7111, content: 見牛, id: KR6q0247_X_2b-mulu-39, level: '2'}
-  - {type: 其他, offset: 7179, content: 得牛, id: KR6q0247_X_2b-mulu-40, level: '2'}
-  - {type: 其他, offset: 7245, content: 牧牛, id: KR6q0247_X_2b-mulu-41, level: '2'}
-  - {type: 其他, offset: 7311, content: 騎牛, id: KR6q0247_X_2b-mulu-42, level: '2'}
-  - {type: 其他, offset: 7377, content: 忘牛, id: KR6q0247_X_2b-mulu-43, level: '2'}
-  - {type: 其他, offset: 7443, content: 人牛不見, id: KR6q0247_X_2b-mulu-44, level: '2'}
-  - {type: 其他, offset: 7513, content: 返本還源, id: KR6q0247_X_2b-mulu-45, level: '2'}
-  - {type: 其他, offset: 7581, content: 入󱈎垂手, id: KR6q0247_X_2b-mulu-46, level: '2'}
-  - {type: 其他, offset: 7647, content: 自得腪和尚六牛圖, id: KR6q0247_X_2b-mulu-47, level: '1'}
-  - {type: 其他, offset: 8034, content: 月窟訓童行, id: KR6q0247_X_2b-mulu-48, level: '1'}
-  - {type: 其他, offset: 8379, content: 雪竇明覺禪師方丈銘, id: KR6q0247_X_2b-mulu-49, level: '1'}
-  - {type: 其他, offset: 8773, content: 義淨三藏誡看經, id: KR6q0247_X_2b-mulu-50, level: '1'}
-  - {type: 其他, offset: 8836, content: 唐太宗題白馬寺, id: KR6q0247_X_2b-mulu-51, level: '1'}
-  - {type: 其他, offset: 8902, content: 洞山息世譏, id: KR6q0247_X_2b-mulu-52, level: '1'}
-  - {type: 其他, offset: 8963, content: 五家宗派括, id: KR6q0247_X_2b-mulu-53, level: '1'}
-  - {type: 其他, offset: 8968, content: 臨濟宗, id: KR6q0247_X_2b-mulu-54, level: '2'}
-  - {type: 其他, offset: 8999, content: 溈仰宗, id: KR6q0247_X_2b-mulu-55, level: '2'}
-  - {type: 其他, offset: 9030, content: 雲門宗, id: KR6q0247_X_2b-mulu-56, level: '2'}
-  - {type: 其他, offset: 9061, content: 曹洞宗, id: KR6q0247_X_2b-mulu-57, level: '2'}
-  - {type: 其他, offset: 9092, content: 法眼宗, id: KR6q0247_X_2b-mulu-58, level: '2'}
-  - {type: 其他, offset: 9132, content: 八溢聖解脫門, id: KR6q0247_X_2b-mulu-59, level: '1'}
-  - {type: 其他, offset: 9256, content: 陳賢良書, id: KR6q0247_X_2b-mulu-60, level: '1'}
-  - {type: 其他, offset: 10205, content: 范文正公勉圓悟禪師行脚, id: KR6q0247_X_2b-mulu-61, level: '1'}
-  - {type: 其他, offset: 10488, content: 高庵悟和尚勸安老僧文, id: KR6q0247_X_2b-mulu-62, level: '1'}
-  - {type: 其他, offset: 10874, content: 達磨師真性頌, id: KR6q0247_X_2b-mulu-63, level: '1'}
-  - {type: 其他, offset: 10978, content: 天人禮枯骨, id: KR6q0247_X_2b-mulu-64, level: '1'}
-  - {type: 其他, offset: 11026, content: 餓鬼鞭尸, id: KR6q0247_X_2b-mulu-65, level: '1'}
-  - {type: 其他, offset: 11070, content: 沙門破二見, id: KR6q0247_X_2b-mulu-66, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6, content: 佛燈明禪師燈記, id: KR6q0247_X_2b-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 336, content: 長明燈序, id: KR6q0247_X_2b-mulu-2, level: '1', mulu_type: 序}
+  - {type: 'cbeta:mulu', offset: 838, content: 尊僧篇, id: KR6q0247_X_2b-mulu-3, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1422, content: 雲峯悅和尚小參, id: KR6q0247_X_2b-mulu-4, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 1788, content: 南岳省行堂記, id: KR6q0247_X_2b-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2149, content: 怡山然禪師發願文, id: KR6q0247_X_2b-mulu-6, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2644, content: 月林觀和尚體道銘, id: KR6q0247_X_2b-mulu-7, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2872, content: 白楊順和尚垂誡, id: KR6q0247_X_2b-mulu-8, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2961, content: 早辰下床念偈呪, id: KR6q0247_X_2b-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3003, content: 洗手面呪, id: KR6q0247_X_2b-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3014, content: 披袈裟念偈呪, id: KR6q0247_X_2b-mulu-11, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3046, content: 入堂偈, id: KR6q0247_X_2b-mulu-12, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3069, content: 登床偈, id: KR6q0247_X_2b-mulu-13, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3108, content: 下鉢偈, id: KR6q0247_X_2b-mulu-14, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3127, content: 聞鎚偈, id: KR6q0247_X_2b-mulu-15, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3150, content: 展鉢偈, id: KR6q0247_X_2b-mulu-16, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3180, content: 施食偈, id: KR6q0247_X_2b-mulu-17, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3213, content: 折水偈, id: KR6q0247_X_2b-mulu-18, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3271, content: 入浴淨身呪, id: KR6q0247_X_2b-mulu-19, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3284, content: 去穢呪, id: KR6q0247_X_2b-mulu-20, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3296, content: 登淨呪, id: KR6q0247_X_2b-mulu-21, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3306, content: 洗淨偈, id: KR6q0247_X_2b-mulu-22, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3317, content: 聞鍾聲偈, id: KR6q0247_X_2b-mulu-23, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3352, content: 一切處一切時常發願云, id: KR6q0247_X_2b-mulu-24, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3390, content: 慈受禪師示眾箴規, id: KR6q0247_X_2b-mulu-25, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4527, content: 佛心和尚坐禪銘, id: KR6q0247_X_2b-mulu-26, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 4857, content: 慈恩大師出家葴, id: KR6q0247_X_2b-mulu-27, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5189, content: 禪月大師戒童行, id: KR6q0247_X_2b-mulu-28, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5499, content: 仁宗皇帝讚僧, id: KR6q0247_X_2b-mulu-29, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 5561, content: 永明壽禪師垂誡, id: KR6q0247_X_2b-mulu-30, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6071, content: 枯禪辭住鼓山, id: KR6q0247_X_2b-mulu-31, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6136, content: 胡尚書和再請, id: KR6q0247_X_2b-mulu-32, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6199, content: 洞山辭親書, id: KR6q0247_X_2b-mulu-33, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6599, content: 後書, id: KR6q0247_X_2b-mulu-34, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6790, content: 娘回書, id: KR6q0247_X_2b-mulu-35, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6969, content: 梁山廓庵則和尚十牛頌, id: KR6q0247_X_2b-mulu-36, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 6979, content: 尋牛, id: KR6q0247_X_2b-mulu-37, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7045, content: 見迹, id: KR6q0247_X_2b-mulu-38, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7111, content: 見牛, id: KR6q0247_X_2b-mulu-39, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7179, content: 得牛, id: KR6q0247_X_2b-mulu-40, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7245, content: 牧牛, id: KR6q0247_X_2b-mulu-41, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7311, content: 騎牛, id: KR6q0247_X_2b-mulu-42, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7377, content: 忘牛, id: KR6q0247_X_2b-mulu-43, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7443, content: 人牛不見, id: KR6q0247_X_2b-mulu-44, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7513, content: 返本還源, id: KR6q0247_X_2b-mulu-45, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7581, content: 入󱈎垂手, id: KR6q0247_X_2b-mulu-46, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7647, content: 自得腪和尚六牛圖, id: KR6q0247_X_2b-mulu-47, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8034, content: 月窟訓童行, id: KR6q0247_X_2b-mulu-48, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8379, content: 雪竇明覺禪師方丈銘, id: KR6q0247_X_2b-mulu-49, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8773, content: 義淨三藏誡看經, id: KR6q0247_X_2b-mulu-50, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8836, content: 唐太宗題白馬寺, id: KR6q0247_X_2b-mulu-51, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8902, content: 洞山息世譏, id: KR6q0247_X_2b-mulu-52, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8963, content: 五家宗派括, id: KR6q0247_X_2b-mulu-53, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8968, content: 臨濟宗, id: KR6q0247_X_2b-mulu-54, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 8999, content: 溈仰宗, id: KR6q0247_X_2b-mulu-55, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9030, content: 雲門宗, id: KR6q0247_X_2b-mulu-56, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9061, content: 曹洞宗, id: KR6q0247_X_2b-mulu-57, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9092, content: 法眼宗, id: KR6q0247_X_2b-mulu-58, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9132, content: 八溢聖解脫門, id: KR6q0247_X_2b-mulu-59, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 9256, content: 陳賢良書, id: KR6q0247_X_2b-mulu-60, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10205, content: 范文正公勉圓悟禪師行脚, id: KR6q0247_X_2b-mulu-61, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10488, content: 高庵悟和尚勸安老僧文, id: KR6q0247_X_2b-mulu-62, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10874, content: 達磨師真性頌, id: KR6q0247_X_2b-mulu-63, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10978, content: 天人禮枯骨, id: KR6q0247_X_2b-mulu-64, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11026, content: 餓鬼鞭尸, id: KR6q0247_X_2b-mulu-65, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11070, content: 沙門破二見, id: KR6q0247_X_2b-mulu-66, level: '1', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 11115, content: 禪門諸祖師偈頌下之下終, id: KR6q0247_X_2b-juan-end, juan_n: 2b, jhead: 禪門諸祖師偈頌下之下終}
 metadata:
   title: 禪門諸祖師偈頌
@@ -83,4 +83,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X66/X66n1298.xml
     old_id: X66n1298
-hash: sha256:b80ad9243870a309adabb793489a656eb8af7ca4812f2e6320c1be39e0df8677
+hash: sha256:289679f95c4c7413b4cb3c49061a24292b9021b684dcd7670ea3e3ef1a5b3187
